@@ -1,0 +1,15 @@
+backend/data/
+backend/models/*.h5
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+.env
+*.zip
+
+FlareSight-*.pptx
+FlareSight-*.mp4
+FlareSight-*.srt
+FlareSight-Preview.png

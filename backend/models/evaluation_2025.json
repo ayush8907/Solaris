@@ -1,0 +1,1503 @@
+{
+  "metrics": {
+    "n": 81,
+    "truth": {
+      "Alpha": 26,
+      "Beta": 55
+    },
+    "actions": {
+      "Insufficient evidence": 65,
+      "Caution": 2,
+      "Protection advisory": 9,
+      "Normal monitoring": 5
+    },
+    "continuum": {
+      "confusion": [
+        [
+          19,
+          7
+        ],
+        [
+          26,
+          29
+        ]
+      ],
+      "accuracy": 0.5925925925925926,
+      "balanced_accuracy": 0.629020979020979
+    },
+    "magnetogram": {
+      "confusion": [
+        [
+          21,
+          5
+        ],
+        [
+          27,
+          28
+        ]
+      ],
+      "accuracy": 0.6049382716049383,
+      "balanced_accuracy": 0.6583916083916084
+    }
+  },
+  "rows": [
+    {
+      "id": "20250113_13950",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6393238306045532,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.9690528512001038,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250113_13956",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6035699248313904,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7413779497146606,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250113_13957",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6052972078323364,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8105126619338989,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250113_13958",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6353089213371277,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.9270590543746948,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250119_13959",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6685317754745483,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.9367241263389587,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250119_13962",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7764366269111633,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.6230524778366089,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250119_13965",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6822216510772705,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.5878497362136841,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250125_13967",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6558331251144409,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7506464123725891,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250125_13969",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7210325598716736,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.6892054080963135,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250125_13972",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7416568398475647,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7513769865036011,
+        "status": "success"
+      },
+      "action": "Caution",
+      "reason": "The models disagree. Review the region and check the image pairing."
+    },
+    {
+      "id": "20250131_13974",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6455096006393433,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.8610581755638123,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250131_13977",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7054732441902161,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7399486899375916,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    },
+    {
+      "id": "20250131_13979",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6351783871650696,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8618549108505249,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250206_13976",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5692853927612305,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.8401362299919128,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250206_13978",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7019999623298645,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7884985208511353,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    },
+    {
+      "id": "20250206_13983",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6892207860946655,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8519166111946106,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250206_13984",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5075787901878357,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.6924751996994019,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250206_13985",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5937711596488953,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8139348030090332,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250212_13986",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.7465984225273132,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8046488165855408,
+        "status": "success"
+      },
+      "action": "Normal monitoring",
+      "reason": "Both models favor a unipolar configuration."
+    },
+    {
+      "id": "20250212_13987",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6901333332061768,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7610486745834351,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250212_13989",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.662425696849823,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.5462354421615601,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250218_13991",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6370257139205933,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8955878615379333,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250218_13993",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5749276280403137,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.555099368095398,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250218_13994",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6381710767745972,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.6500610113143921,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250218_13997",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6163267493247986,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7474636435508728,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250218_13999",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5798172354698181,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.5634651780128479,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250302_14004",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7329859137535095,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.6882370710372925,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250302_14006",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5644047856330872,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.5166068077087402,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250302_14007",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7888569235801697,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7945846319198608,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    },
+    {
+      "id": "20250302_14008",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6407414078712463,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.9279558658599854,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250302_14009",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7520774602890015,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.5921095013618469,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250302_14010",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5512124300003052,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8292607069015503,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250308_14011",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6671661138534546,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.6106703281402588,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250308_14017",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6353089213371277,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.9733926057815552,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250314_14018",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.7239584922790527,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.6062188744544983,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250314_14020",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5410496592521667,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.878175675868988,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250314_14022",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.524371862411499,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7032231688499451,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250314_14023",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6948083639144897,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.9332504868507385,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250314_14025",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5627662539482117,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.6374921202659607,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250314_14026",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6333991289138794,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7944000363349915,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250314_14027",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6348968744277954,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8102619647979736,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250320_14028",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5893681049346924,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.8690606355667114,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250320_14030",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5858787894248962,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.5005077719688416,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250320_14034",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5257695913314819,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.521695613861084,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250320_14035",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7160137295722961,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.5370652675628662,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250401_14043",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6112876534461975,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.8333269953727722,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250401_14044",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5721604228019714,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.568897008895874,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250401_14045",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6351543664932251,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.846342921257019,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250401_14049",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5421092510223389,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.5138922929763794,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250407_14046",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6582676768302917,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.5761617422103882,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250407_14055",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5198845863342285,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.6044809818267822,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250413_14056",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.7202771902084351,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8165701627731323,
+        "status": "success"
+      },
+      "action": "Normal monitoring",
+      "reason": "Both models favor a unipolar configuration."
+    },
+    {
+      "id": "20250413_14060",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7662049531936646,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7247826457023621,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    },
+    {
+      "id": "20250413_14061",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6739379167556763,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.653765082359314,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250419_14064",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.780290961265564,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.8579191565513611,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    },
+    {
+      "id": "20250419_14065",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6687632203102112,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.6374830603599548,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250419_14066",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6830742359161377,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7810716032981873,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250425_14067",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5015289783477783,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8639323711395264,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250425_14068",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6771895885467529,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8086598515510559,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250425_14069",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5874150991439819,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7350186705589294,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250425_14070",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.8024704456329346,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.739837646484375,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    },
+    {
+      "id": "20250425_14073",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6888927817344666,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7405835390090942,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250501_14072",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6338799595832825,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.5046305656433105,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250501_14076",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.7381892204284668,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7596274614334106,
+        "status": "success"
+      },
+      "action": "Normal monitoring",
+      "reason": "Both models favor a unipolar configuration."
+    },
+    {
+      "id": "20250507_14081",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7926657199859619,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7920786738395691,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    },
+    {
+      "id": "20250513_14084",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6353558301925659,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7458891272544861,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250513_14085",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6455578207969666,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.721097469329834,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250519_14089",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.5192469358444214,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.7153589725494385,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250519_14090",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.7087805271148682,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7381088137626648,
+        "status": "success"
+      },
+      "action": "Caution",
+      "reason": "The models disagree. Review the region and check the image pairing."
+    },
+    {
+      "id": "20250519_14091",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6079924702644348,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.803729772567749,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250525_14092",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.7446994185447693,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8477790951728821,
+        "status": "success"
+      },
+      "action": "Normal monitoring",
+      "reason": "Both models favor a unipolar configuration."
+    },
+    {
+      "id": "20250525_14093",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7639526724815369,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.6526424884796143,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250525_14096",
+      "truth": "Alpha",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6985461711883545,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8831762075424194,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250525_14097",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6337215900421143,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.5583429336547852,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250525_14098",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.7899326086044312,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.8059831857681274,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    },
+    {
+      "id": "20250606_14105",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.6406176686286926,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.8435009717941284,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250606_14106",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.5201159119606018,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7686233520507812,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250612_14109",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6152867674827576,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.6318395137786865,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250612_14110",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.6814389824867249,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.6125243306159973,
+        "status": "success"
+      },
+      "action": "Insufficient evidence",
+      "reason": "Both models must reach a 70% classification score."
+    },
+    {
+      "id": "20250618_14111",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Alpha",
+        "score": 0.702268123626709,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Alpha",
+        "score": 0.8590249419212341,
+        "status": "success"
+      },
+      "action": "Normal monitoring",
+      "reason": "Both models favor a unipolar configuration."
+    },
+    {
+      "id": "20250624_14117",
+      "truth": "Beta",
+      "continuum": {
+        "version": "5f473efc7a04",
+        "label": "Beta",
+        "score": 0.8018935918807983,
+        "status": "success"
+      },
+      "magnetogram": {
+        "version": "1d6c89e7c07a",
+        "label": "Beta",
+        "score": 0.7786235213279724,
+        "status": "success"
+      },
+      "action": "Protection advisory",
+      "reason": "Both models favor a bipolar configuration. Check measured space weather before acting."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "20230823_13411",
+    "region": "13411",
+    "date": "20230823",
+    "label": "Alpha",
+    "urls": [
+      "https://www.solarmonitor.org/data/2023/08/23/pngs/chmi/chmi_06173_ar_13411_20230823_024643.png",
+      "https://www.solarmonitor.org/data/2023/08/23/pngs/shmi/shmi_maglc_ar_13411_20230823_015843.png"
+    ],
+    "report": "https://www.solarmonitor.org/data/2023/08/23/meta/0823SRS.txt"
+  },
+  {
+    "id": "20240605_13702",
+    "region": "13702",
+    "date": "20240605",
+    "label": "Alpha",
+    "urls": [
+      "https://www.solarmonitor.org/data/2024/06/05/pngs/chmi/chmi_06173_ar_13702_20240605_024645.png",
+      "https://www.solarmonitor.org/data/2024/06/05/pngs/shmi/shmi_maglc_ar_13702_20240605_015845.png"
+    ],
+    "report": "https://www.solarmonitor.org/data/2024/06/05/meta/0605SRS.txt"
+  },
+  {
+    "id": "20230101_13179",
+    "region": "13179",
+    "date": "20230101",
+    "label": "Beta",
+    "urls": [
+      "https://www.solarmonitor.org/data/2023/01/01/pngs/chmi/chmi_06173_ar_13179_20230101_034629.png",
+      "https://www.solarmonitor.org/data/2023/01/01/pngs/shmi/shmi_maglc_ar_13179_20230101_025829.png"
+    ],
+    "report": "https://www.solarmonitor.org/data/2023/01/01/meta/0101SRS.txt"
+  },
+  {
+    "id": "20230119_13191",
+    "region": "13191",
+    "date": "20230119",
+    "label": "Beta",
+    "urls": [
+      "https://www.solarmonitor.org/data/2023/01/19/pngs/chmi/chmi_06173_ar_13191_20230119_033430.png",
+      "https://www.solarmonitor.org/data/2023/01/19/pngs/shmi/shmi_maglc_ar_13191_20230119_025830.png"
+    ],
+    "report": "https://www.solarmonitor.org/data/2023/01/19/meta/0119SRS.txt"
+  },
+  {
+    "id": "20230612_13326",
+    "region": "13326",
+    "date": "20230612",
+    "label": "Alpha",
+    "urls": [
+      "https://www.solarmonitor.org/data/2023/06/12/pngs/chmi/chmi_06173_ar_13326_20230612_024645.png",
+      "https://www.solarmonitor.org/data/2023/06/12/pngs/shmi/shmi_maglc_ar_13326_20230612_015845.png"
+    ],
+    "report": "https://www.solarmonitor.org/data/2023/06/12/meta/0612SRS.txt"
+  },
+  {
+    "id": "20240909_13821",
+    "region": "13821",
+    "date": "20240909",
+    "label": "Beta",
+    "urls": [
+      "https://www.solarmonitor.org/data/2024/09/09/pngs/chmi/chmi_06173_ar_13821_20240909_024641.png",
+      "https://www.solarmonitor.org/data/2024/09/09/pngs/shmi/shmi_maglc_ar_13821_20240909_015841.png"
+    ],
+    "report": "https://www.solarmonitor.org/data/2024/09/09/meta/0909SRS.txt"
+  },
+  {
+    "id": "20230107_13180",
+    "region": "13180",
+    "date": "20230107",
+    "label": "Beta",
+    "urls": [
+      "https://www.solarmonitor.org/data/2023/01/07/pngs/chmi/chmi_06173_ar_13180_20230107_033429.png",
+      "https://www.solarmonitor.org/data/2023/01/07/pngs/shmi/shmi_maglc_ar_13180_20230107_025829.png"
+    ],
+    "report": "https://www.solarmonitor.org/data/2023/01/07/meta/0107SRS.txt"
+  },
+  {
+    "id": "20230113_13185",
+    "region": "13185",
+    "date": "20230113",
+    "label": "Beta",
+    "urls": [
+      "https://www.solarmonitor.org/data/2023/01/13/pngs/chmi/chmi_06173_ar_13185_20230113_033429.png",
+      "https://www.solarmonitor.org/data/2023/01/13/pngs/shmi/shmi_maglc_ar_13185_20230113_025829.png"
+    ],
+    "report": "https://www.solarmonitor.org/data/2023/01/13/meta/0113SRS.txt"
+  }
+]
